@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T05:57-03:00",
+ "actualizado": "2026-11-28T14:38-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,15 +30,15 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 29,
+   "encontrados": 28,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 225,
+   "encontrados": 272,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 178,
+   "encontrados": 170,
    "errores": 0
   }
  },
