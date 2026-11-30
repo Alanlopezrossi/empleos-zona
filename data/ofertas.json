@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T23:45-03:00",
+ "actualizado": "2026-11-30T19:42-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,19 +30,67 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 28,
+   "encontrados": 32,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 181,
+   "encontrados": 262,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 230,
+   "encontrados": 124,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "7f3b24be0058adb4",
+   "puesto": "Ayudante de cocina",
+   "empresa": "Grupo Gestión",
+   "localidad": "Bragado",
+   "rubro": "Gastronomía y hotelería",
+   "resumen": "Búsqueda reciente para comedor industrial en Bragado; no se detallan requisitos ni jornada.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ayudante-de-cocina-para-comedor-industrial-en-bragado-B6EC62336C22934661373E686DCF3405",
+   "fecha": "2026-11-30",
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "2cbebdc9e6b3f44f",
+   "puesto": "Encargado/a de comedor industrial",
+   "empresa": "LISERAR S.A.",
+   "localidad": "Bragado",
+   "rubro": "Gastronomía y hotelería",
+   "resumen": "Vacante en Bragado con sueldo publicado de $2.500.000 mensuales; no se detallan requisitos ni jornada.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-encargado-de-comedor-industrial-en-bragado-9CC5DC993603929F61373E686DCF3405",
+   "fecha": "2026-11-30",
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "fc888c02f1413d37",
+   "puesto": "Operario/a de producción",
+   "empresa": "Bayton",
+   "localidad": "Bragado",
+   "rubro": "Industria y producción",
+   "resumen": "Búsqueda reciente de operarios de producción en Bragado; no se detallan requisitos ni jornada.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operarios-de-produccion-bragado-en-bragado-8D4EEB7A47AC121D61373E686DCF3405",
+   "fecha": "2026-11-30",
+   "detectado": "2026-11-30"
+  },
+  {
+   "id": "80e86b734c877580",
+   "puesto": "Picker",
+   "empresa": "Zwork",
+   "localidad": "9 de Julio",
+   "rubro": "Comercio y ventas",
+   "resumen": "Vacante de picker en 9 de Julio; publicada hace 3 horas.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-pickers-9-de-julio-part-time-4hs-en-9-de-julio-E4690395CC6A672861373E686DCF3405",
+   "fecha": "2026-11-30",
+   "detectado": "2026-11-30"
+  },
   {
    "id": "63c61e07ee3e56e0",
    "puesto": "Comercial Sr. Agro",
@@ -282,21 +330,6 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-qa-tester-as-con-experiencia-en-as-en-25-de-mayo-849362E63FD6F00661373E686DCF3405",
    "fecha": "2026-11-04",
    "detectado": "2026-11-12"
-  },
-  {
-   "id": "0399c385a4f5d5de",
-   "puesto": "Kineciologo",
-   "empresa": "",
-   "localidad": "9 de Julio",
-   "rubro": "Salud",
-   "resumen": "",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-kineciologo-a-domicilio-en-9-de-julio-C33A414D1E8F4BAC61373E686DCF3405",
-   "fecha": "2026-10-30",
-   "detectado": "2026-11-12",
-   "otras_fuentes": [
-    "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-kineciologo-kinesiologo-matriculado-para-atencion-domiciliaria-en-9-de-julio-40A119342C04349061373E686DCF3405"
-   ]
   }
  ]
 }
