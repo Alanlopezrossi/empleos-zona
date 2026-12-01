@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T19:42-03:00",
+ "actualizado": "2026-12-01T14:29-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,19 +30,32 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 32,
+   "encontrados": 31,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 262,
-   "errores": 0
+   "encontrados": 240,
+   "errores": 1,
+   "ultimo_error": "Chivilcoy: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Chivilcoy%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20laboral%22"
   },
   "Buscador web": {
-   "encontrados": 124,
+   "encontrados": 210,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "8aa39525efa126ee",
+   "puesto": "Vigilador/a",
+   "empresa": "Grupo San Miguel",
+   "localidad": "9 de Julio",
+   "rubro": "Seguridad",
+   "resumen": "Vacante de vigilador en 9 de Julio; remuneración mensual publicada.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vigilador-localidad-9-de-julio-buenos-aires-en-9-de-julio-5C129B557D34082161373E686DCF3405",
+   "fecha": "2026-12-01",
+   "detectado": "2026-12-01"
+  },
   {
    "id": "7f3b24be0058adb4",
    "puesto": "Ayudante de cocina",
@@ -138,18 +151,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeU1LaERUODVtb0R0c1hsSGFUeEtuTHNCdVlMLWZSQVZzWXZtZU9kTWZyekhMUnZ5OXdTV2tyRnpZNHZCQUZyMncwU21CdXdSeHpNb1REUzNoMEpUbkd1RlIzNk90cW5PZElWMjlXQmx3VXVkaHBwZG1CUkhxU19hV1JjeGlTN1g2QjdJem1LY3NJeE5vUzMyZXMwYUFBXzdmLTdKSzdJZjM1VnBMb215eFFYV0xPRVJ0NXdWVURIUXhlYjhhX2pFWHpzLWNtRDJp?oc=5",
    "fecha": "2026-11-20",
    "detectado": "2026-11-22"
-  },
-  {
-   "id": "42917e9bc952cac4",
-   "puesto": "Topógrafo/a",
-   "empresa": "INGEA AGRIMENSURA SRL",
-   "localidad": "Bragado",
-   "rubro": "Construcción y oficios",
-   "resumen": "Topógrafo/a de obra, 4.000.000 mensual, jornada completa, Bragado.",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-topografoa-de-obra-en-bragado-8402C44AF3166A0D61373E686DCF3405",
-   "fecha": "2026-11-18",
-   "detectado": "2026-11-18"
   },
   {
    "id": "42d361b775b02691",
