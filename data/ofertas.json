@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T07:41-03:00",
+ "actualizado": "2026-12-04T18:31-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,15 +30,15 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 32,
+   "encontrados": 31,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 216,
+   "encontrados": 301,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 140,
+   "encontrados": 268,
    "errores": 0
   }
  },
@@ -293,18 +293,6 @@
    "fuente": "Computrabajo",
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesora-de-ventas-todomoda-isadora-chivilcoy-en-chivilcoy-D8AF52447F56636361373E686DCF3405",
    "fecha": "2026-11-09",
-   "detectado": "2026-11-12"
-  },
-  {
-   "id": "0a2e66699f8838b5",
-   "puesto": "Empleado Polivalente, Ecommerce picking",
-   "empresa": "",
-   "localidad": "Chivilcoy",
-   "rubro": "Transporte y logística",
-   "resumen": "",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-empleado-polivalente-ecommerce-picking-chivilcoy-en-chivilcoy-A3DEBF0C633ABB0061373E686DCF3405",
-   "fecha": "2026-11-07",
    "detectado": "2026-11-12"
   },
   {
