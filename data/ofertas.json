@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T18:31-03:00",
+ "actualizado": "2026-12-05T06:12-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,11 +34,11 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 301,
+   "encontrados": 290,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 268,
+   "encontrados": 190,
    "errores": 0
   }
  },
@@ -317,18 +317,6 @@
    "fuente": "Computrabajo",
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedoras-comerciales-independientes-chivilcoy-en-chivilcoy-CC6CFF28E9B4A41E61373E686DCF3405",
    "fecha": "2026-11-06",
-   "detectado": "2026-11-12"
-  },
-  {
-   "id": "cfbed90ed25b4d21",
-   "puesto": "QA Tester AS",
-   "empresa": "",
-   "localidad": "25 de Mayo",
-   "rubro": "Tecnología",
-   "resumen": "",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-qa-tester-as-con-experiencia-en-as-en-25-de-mayo-849362E63FD6F00661373E686DCF3405",
-   "fecha": "2026-11-04",
    "detectado": "2026-11-12"
   }
  ]
