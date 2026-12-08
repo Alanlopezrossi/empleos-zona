@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T19:59-03:00",
+ "actualizado": "2026-12-08T08:55-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,16 +34,39 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 245,
-   "errores": 1,
-   "ultimo_error": "Chivilcoy: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Chivilcoy%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20laboral%22"
+   "encontrados": 259,
+   "errores": 0
   },
   "Buscador web": {
-   "encontrados": 111,
+   "encontrados": 221,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "5220935a1ce84693",
+   "puesto": "Asistente de Servicios Payway",
+   "empresa": "Siscard",
+   "localidad": "9 de Julio",
+   "rubro": "Comercio y ventas",
+   "resumen": "Atención de servicios Payway para comercios; requiere residencia en 9 de Julio.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-servicios-payway-para-comercios-con-residencia-en-9-de-julio--en-9-de-julio-B204C331DA17538761373E686DCF3405",
+   "fecha": "2026-12-08",
+   "detectado": "2026-12-08"
+  },
+  {
+   "id": "f4b65793b7d9787b",
+   "puesto": "Vendedor/a comercial independiente",
+   "empresa": "Grupo San Miguel",
+   "localidad": "Chivilcoy",
+   "rubro": "Comercio y ventas",
+   "resumen": "Venta comercial independiente; modalidad presencial y remota, con remuneración mensual informada.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedoras-comerciales-independientes-chivilcoy-en-chivilcoy-CC6CFF28E9B4A41E61373E686DCF3405",
+   "fecha": "2026-12-08",
+   "detectado": "2026-12-08"
+  },
   {
    "id": "39958114cfcb5e41",
    "puesto": "Operarios/as de produccion Zona Chivilcoy",
