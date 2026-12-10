@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T09:54-03:00",
+ "actualizado": "2026-12-10T01:17-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,11 +34,11 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 250,
+   "encontrados": 251,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 121,
+   "encontrados": 260,
    "errores": 0
   }
  },
@@ -293,30 +293,6 @@
    "fuente": "Noticias locales",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ1ZpU3paczA4QlNwaXU4bXBxZGNEVFZyTHRaRGV4ajIwRXlfYVRwYkh0d2JXUnVmOWpoeEJkenpoVmZPNEprM2lBS3JCOEVzM3JaSWFUWkFyYWl0Vm50SmhPTDJqLU5wcjl3aW5Cend0N2FwZlhBdU10bVBpMzFJaXRzbUtSYmlfT3VFangzNEpqdEpWb0V1WnpGNjZqc1JDdURpV2tWREVRODc4QXhtX0xXbWk5aXNFQm96bnluLXFSaTktM3I5QlBJcTUtbW5uRlpLTVhBRGRXZjBOdXYxc2RQV3pZSEEzQ3N4MjJtTFI?oc=5",
    "fecha": "2026-11-10",
-   "detectado": "2026-11-12"
-  },
-  {
-   "id": "52efbde0b2d74238",
-   "puesto": "Sales Development Representative",
-   "empresa": "",
-   "localidad": "25 de Mayo",
-   "rubro": "Comercio y ventas",
-   "resumen": "",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-sales-development-representative-sdr-remote-en-25-de-mayo-9CAA276D11F740BB61373E686DCF3405",
-   "fecha": "2026-11-09",
-   "detectado": "2026-11-12"
-  },
-  {
-   "id": "8496b2b3211d1a71",
-   "puesto": "Asesor/a de Ventas  Todomoda , Isadora",
-   "empresa": "",
-   "localidad": "Chivilcoy",
-   "rubro": "Comercio y ventas",
-   "resumen": "",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesora-de-ventas-todomoda-isadora-chivilcoy-en-chivilcoy-D8AF52447F56636361373E686DCF3405",
-   "fecha": "2026-11-09",
    "detectado": "2026-11-12"
   }
  ]
