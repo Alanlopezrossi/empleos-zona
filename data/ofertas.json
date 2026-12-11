@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T01:17-03:00",
+ "actualizado": "2026-12-10T23:44-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,19 +30,43 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 31,
+   "encontrados": 34,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 251,
+   "encontrados": 249,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 260,
+   "encontrados": 171,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "4d9f6426e80e2899",
+   "puesto": "Ejecutivo/a de Captación y Desarrollo de Comercios",
+   "empresa": "Solvens Servicios Especializados",
+   "localidad": "Lobos",
+   "rubro": "Comercio y ventas",
+   "resumen": "Trabajo presencial y remoto; captación y desarrollo de comercios en Lobos.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivoa-de-captacion-y-desarrollo-de-comercios-trabajo-en-calle-y-remoto-lobos-en-lobos-C7F478DF6BB35A8C61373E686DCF3405",
+   "fecha": "2026-12-10",
+   "detectado": "2026-12-10"
+  },
+  {
+   "id": "29b98f091fefc0f0",
+   "puesto": "Ejecutivo/a de Captación y Desarrollo de Comercios",
+   "empresa": "Solvens Servicios Especializados",
+   "localidad": "Chivilcoy",
+   "rubro": "Comercio y ventas",
+   "resumen": "Trabajo presencial y remoto; captación y desarrollo de comercios en Chivilcoy.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivoa-de-captacion-y-desarrollo-de-comercios-trabajo-en-calle-y-remoto-chivilcoy-en-chivilcoy-DC3A933D207FE19C61373E686DCF3405",
+   "fecha": "2026-12-10",
+   "detectado": "2026-12-10"
+  },
   {
    "id": "5220935a1ce84693",
    "puesto": "Asistente de Servicios Payway",
@@ -66,6 +90,18 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedoras-comerciales-independientes-chivilcoy-en-chivilcoy-CC6CFF28E9B4A41E61373E686DCF3405",
    "fecha": "2026-12-08",
    "detectado": "2026-12-08"
+  },
+  {
+   "id": "8496b2b3211d1a71",
+   "puesto": "Asesor/a de Ventas",
+   "empresa": "Blue Star Group",
+   "localidad": "Chivilcoy",
+   "rubro": "Comercio y ventas",
+   "resumen": "Asesor/a de ventas para Todomoda e Isadora en Chivilcoy.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesora-de-ventas-todomoda-isadora-chivilcoy-en-chivilcoy-D8AF52447F56636361373E686DCF3405",
+   "fecha": "2026-12-03",
+   "detectado": "2026-12-10"
   },
   {
    "id": "39958114cfcb5e41",
