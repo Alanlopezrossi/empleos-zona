@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T23:35-03:00",
+ "actualizado": "2026-12-12T22:17-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,19 +30,31 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 36,
+   "encontrados": 34,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 252,
+   "encontrados": 249,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 143,
+   "encontrados": 206,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "4b895ae8fe473fa6",
+   "puesto": "Asistente de Servicios Payway",
+   "empresa": "Siscard",
+   "localidad": "Saladillo",
+   "rubro": "Comercio y ventas",
+   "resumen": "Atención de servicios Payway para comercios; requiere residencia en Saladillo.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-servicios-payway-para-comercios-con-residencia-en-saladillo-en-saladillo-077B0634B3E61C6261373E686DCF3405",
+   "fecha": "2026-12-10",
+   "detectado": "2026-12-12"
+  },
   {
    "id": "4d9f6426e80e2899",
    "puesto": "Ejecutivo/a de Captación y Desarrollo de Comercios",
@@ -76,18 +88,6 @@
    "resumen": "Atención de servicios Payway para comercios; requiere residencia en 9 de Julio.",
    "fuente": "Computrabajo",
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-servicios-payway-para-comercios-con-residencia-en-9-de-julio--en-9-de-julio-B204C331DA17538761373E686DCF3405",
-   "fecha": "2026-12-08",
-   "detectado": "2026-12-08"
-  },
-  {
-   "id": "f4b65793b7d9787b",
-   "puesto": "Vendedor/a comercial independiente",
-   "empresa": "Grupo San Miguel",
-   "localidad": "Chivilcoy",
-   "rubro": "Comercio y ventas",
-   "resumen": "Venta comercial independiente; modalidad presencial y remota, con remuneración mensual informada.",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedoras-comerciales-independientes-chivilcoy-en-chivilcoy-CC6CFF28E9B4A41E61373E686DCF3405",
    "fecha": "2026-12-08",
    "detectado": "2026-12-08"
   },
@@ -281,18 +281,6 @@
    "fuente": "Computrabajo",
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-mantenimiento-en-chivilcoy-4F6D007C5329778261373E686DCF3405",
    "fecha": "2026-11-12",
-   "detectado": "2026-11-12"
-  },
-  {
-   "id": "af4af65caf77bbbf",
-   "puesto": "Vendedoras Comerciales Independientes. Bragado",
-   "empresa": "",
-   "localidad": "Bragado",
-   "rubro": "Comercio y ventas",
-   "resumen": "",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedoras-comerciales-independientes-bragado-en-bragado-35A0EAE70BC7FDDA61373E686DCF3405",
-   "fecha": "2026-11-11",
    "detectado": "2026-11-12"
   }
  ]
