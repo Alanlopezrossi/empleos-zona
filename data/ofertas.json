@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T22:05-03:00",
+ "actualizado": "2026-12-14T12:48-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,20 +30,55 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 34,
+   "encontrados": 35,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 238,
-   "errores": 1,
-   "ultimo_error": "Bragado: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bragado%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20laboral%22%20O"
+   "encontrados": 249,
+   "errores": 0
   },
   "Buscador web": {
-   "encontrados": 183,
+   "encontrados": 238,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "daa0abfad40c53db",
+   "puesto": "Administrativo/a de Atención al Cliente y Postventa",
+   "empresa": "Importante empresa del sector de Mantenimiento",
+   "localidad": "25 de Mayo",
+   "rubro": "Administración y oficina",
+   "resumen": "Atención al cliente y postventa; modalidad presencial y remota, salario mensual de $1.150.000.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativoa-de-atencion-al-cliente-y-postventa-en-25-de-mayo-4353F881F6B9935E61373E686DCF3405",
+   "fecha": "2026-12-14",
+   "detectado": "2026-12-14"
+  },
+  {
+   "id": "8313e4426333e536",
+   "puesto": "Técnico/a comercial de terminales de cobro POS",
+   "empresa": "Empresa de servicios a redes de POS",
+   "localidad": "Lobos",
+   "rubro": "Comercio y ventas",
+   "resumen": "Vacante comercial en Lobos para terminales de cobro POS; publicada hace 3 horas.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-comercial-terminales-de-cobros-pos-lobos-en-lobos-885DAAFA166A5DA261373E686DCF3405",
+   "fecha": "2026-12-14",
+   "detectado": "2026-12-14"
+  },
+  {
+   "id": "29c9103a89656b0d",
+   "puesto": "Ingeniero/a de mantenimiento",
+   "empresa": "Consultores de Empresas",
+   "localidad": "Chivilcoy",
+   "rubro": "Industria y producción",
+   "resumen": "Vacante de mantenimiento en Chivilcoy; publicada hace 7 días.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-mantenimiento-en-chivilcoy-4F6D007C5329778261373E686DCF3405",
+   "fecha": "2026-12-14",
+   "detectado": "2026-12-14"
+  },
   {
    "id": "af4af65caf77bbbf",
    "puesto": "Vendedora comercial independiente",
@@ -247,30 +282,6 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-mecanico-electronico-con-experiencia-en-diagnositco-de-fallas-en-chivilcoy-F6D0F69F187A7AD561373E686DCF3405",
    "fecha": "2026-11-17",
    "detectado": "2026-11-17"
-  },
-  {
-   "id": "0de79e19bf03015c",
-   "puesto": "Vendedor/a",
-   "empresa": "La Fabrica SRL",
-   "localidad": "25 de Mayo",
-   "rubro": "Comercio y ventas",
-   "resumen": "Vendedor viajante plurimarca, sueldo base 3.000.000 + comisiones, jornada completa.",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedor-viajante-plurimarca-con-experiencia-y-cartera-de-clientes-en-25-de-mayo-60F5AB858812BDF361373E686DCF3405",
-   "fecha": "2026-11-13",
-   "detectado": "2026-11-13"
-  },
-  {
-   "id": "b8e0b2fba6f84b45",
-   "puesto": "Cajero/as para empresa de pagos zona chivilcoy",
-   "empresa": "Adecco Argentina S.A.",
-   "localidad": "Chivilcoy",
-   "rubro": "Comercio y ventas",
-   "resumen": "",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajeroas-para-empresa-de-pagos-zona-chivilcoy-en-chivilcoy-D44E0C9A49F2777861373E686DCF3405",
-   "fecha": "2026-11-13",
-   "detectado": "2026-11-13"
   }
  ]
 }
