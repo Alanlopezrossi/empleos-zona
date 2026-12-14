@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T22:17-03:00",
+ "actualizado": "2026-12-13T22:05-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,15 +34,28 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 249,
-   "errores": 0
+   "encontrados": 238,
+   "errores": 1,
+   "ultimo_error": "Bragado: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bragado%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20laboral%22%20O"
   },
   "Buscador web": {
-   "encontrados": 206,
+   "encontrados": 183,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "af4af65caf77bbbf",
+   "puesto": "Vendedora comercial independiente",
+   "empresa": "Grupo San Miguel",
+   "localidad": "Bragado",
+   "rubro": "Comercio y ventas",
+   "resumen": "Venta comercial independiente en modalidad presencial y remota; remuneración mensual publicada de $1.000.000.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedoras-comerciales-independientes-bragado-en-bragado-35A0EAE70BC7FDDA61373E686DCF3405",
+   "fecha": "2026-12-13",
+   "detectado": "2026-12-13"
+  },
   {
    "id": "4b895ae8fe473fa6",
    "puesto": "Asistente de Servicios Payway",
@@ -258,30 +271,6 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajeroas-para-empresa-de-pagos-zona-chivilcoy-en-chivilcoy-D44E0C9A49F2777861373E686DCF3405",
    "fecha": "2026-11-13",
    "detectado": "2026-11-13"
-  },
-  {
-   "id": "daa0abfad40c53db",
-   "puesto": "Administrativo/a de Atención al Cliente y Postventa",
-   "empresa": "",
-   "localidad": "25 de Mayo",
-   "rubro": "Administración y oficina",
-   "resumen": "",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativoa-de-atencion-al-cliente-y-postventa-en-25-de-mayo-4353F881F6B9935E61373E686DCF3405",
-   "fecha": "2026-11-12",
-   "detectado": "2026-11-12"
-  },
-  {
-   "id": "29c9103a89656b0d",
-   "puesto": "Ingeniero de mantenimiento",
-   "empresa": "",
-   "localidad": "Chivilcoy",
-   "rubro": "Industria y producción",
-   "resumen": "",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-mantenimiento-en-chivilcoy-4F6D007C5329778261373E686DCF3405",
-   "fecha": "2026-11-12",
-   "detectado": "2026-11-12"
   }
  ]
 }
