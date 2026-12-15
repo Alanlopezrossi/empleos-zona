@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T12:48-03:00",
+ "actualizado": "2026-12-15T10:20-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,19 +30,32 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 35,
+   "encontrados": 37,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 249,
-   "errores": 0
+   "encontrados": 212,
+   "errores": 2,
+   "ultimo_error": "Lobos: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Lobos%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20laboral%22%20OR%20"
   },
   "Buscador web": {
-   "encontrados": 238,
+   "encontrados": 140,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "9f330b597da19498",
+   "puesto": "Jefe de Ventas",
+   "empresa": "BLOIS S.A.",
+   "localidad": "Lobos",
+   "rubro": "Comercio y ventas",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-ventas-en-lobos-646EC2ECEB859D8A61373E686DCF3405",
+   "fecha": "2026-12-15",
+   "detectado": "2026-12-15"
+  },
   {
    "id": "daa0abfad40c53db",
    "puesto": "Administrativo/a de Atención al Cliente y Postventa",
@@ -126,6 +139,18 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivoa-de-captacion-y-desarrollo-de-comercios-trabajo-en-calle-y-remoto-chivilcoy-en-chivilcoy-DC3A933D207FE19C61373E686DCF3405",
    "fecha": "2026-12-10",
    "detectado": "2026-12-10"
+  },
+  {
+   "id": "b8e0b2fba6f84b45",
+   "puesto": "Cajero/as para empresa de pagos zona chivilcoy",
+   "empresa": "Adecco Argentina S.A.",
+   "localidad": "Chivilcoy",
+   "rubro": "Comercio y ventas",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajeroas-para-empresa-de-pagos-zona-chivilcoy-en-chivilcoy-D44E0C9A49F2777861373E686DCF3405",
+   "fecha": "2026-12-08",
+   "detectado": "2026-12-15"
   },
   {
    "id": "5220935a1ce84693",
