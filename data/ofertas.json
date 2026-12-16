@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T05:05-03:00",
+ "actualizado": "2026-12-16T16:30-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,21 +30,44 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 0,
-   "errores": 9,
-   "ultimo_error": "Chivilcoy: 403 Client Error: Forbidden for url: https://ar.computrabajo.com/empleos-en-buenos-aires-en-chivilcoy"
+   "encontrados": 39,
+   "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 221,
-   "errores": 2,
-   "ultimo_error": "Alberti: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Alberti%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20laboral%22%20O"
+   "encontrados": 191,
+   "errores": 1,
+   "ultimo_error": "9 de Julio: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%229%20de%20Julio%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20labo"
   },
   "Buscador web": {
-   "encontrados": 0,
+   "encontrados": 170,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "44a95128ea862ad6",
+   "puesto": "Comercial Sr. Agro",
+   "empresa": "B&B Consultores",
+   "localidad": "9 de Julio",
+   "rubro": "Agro",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-9-de-julio-14F809E50859AF2D61373E686DCF3405",
+   "fecha": "2026-12-16",
+   "detectado": "2026-12-16"
+  },
+  {
+   "id": "0029ac4a4382725a",
+   "puesto": "Asistente de Ventas Part Time (Chivilcoy)",
+   "empresa": "Adecco Argentina S.A.",
+   "localidad": "Chivilcoy",
+   "rubro": "Comercio y ventas",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-ventas-part-time-chivilcoy-en-chivilcoy-A381292E5AAD226261373E686DCF3405",
+   "fecha": "2026-12-16",
+   "detectado": "2026-12-16"
+  },
   {
    "id": "9f330b597da19498",
    "puesto": "Jefe de Ventas",
@@ -166,18 +189,6 @@
    "detectado": "2026-12-08"
   },
   {
-   "id": "8496b2b3211d1a71",
-   "puesto": "Asesor/a de Ventas",
-   "empresa": "Blue Star Group",
-   "localidad": "Chivilcoy",
-   "rubro": "Comercio y ventas",
-   "resumen": "Asesor/a de ventas para Todomoda e Isadora en Chivilcoy.",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesora-de-ventas-todomoda-isadora-chivilcoy-en-chivilcoy-D8AF52447F56636361373E686DCF3405",
-   "fecha": "2026-12-03",
-   "detectado": "2026-12-10"
-  },
-  {
    "id": "39958114cfcb5e41",
    "puesto": "Operarios/as de produccion Zona Chivilcoy",
    "empresa": "Grupo Gestión",
@@ -259,7 +270,10 @@
    "fuente": "Computrabajo",
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-25-de-mayo-5819F402EE2DC61761373E686DCF3405",
    "fecha": "2026-11-25",
-   "detectado": "2026-11-25"
+   "detectado": "2026-11-25",
+   "otras_fuentes": [
+    "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-25-de-mayo-77D2F6F18688675D61373E686DCF3405"
+   ]
   },
   {
    "id": "e1d5ad4129239277",
