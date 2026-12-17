@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:48-03:00",
+ "actualizado": "2026-12-17T12:52-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,19 +30,43 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 39,
+   "encontrados": 41,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 245,
+   "encontrados": 250,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 219,
+   "encontrados": 87,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "464fa2fe0df5ed62",
+   "puesto": "Operador VONQ Test",
+   "empresa": "Verisure Argentina",
+   "localidad": "25 de Mayo",
+   "rubro": "Otros",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-vonq-test-general-services-en-25-de-mayo-751F127E82C1C45761373E686DCF3405",
+   "fecha": "2026-12-17",
+   "detectado": "2026-12-17"
+  },
+  {
+   "id": "80f8a21feb8e8b1f",
+   "puesto": "Tecncio Torrero",
+   "empresa": "Rjlconsultores",
+   "localidad": "Chivilcoy",
+   "rubro": "Otros",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecncio-torrero-en-chivilcoy-4229813AD20C92C361373E686DCF3405",
+   "fecha": "2026-12-17",
+   "detectado": "2026-12-17"
+  },
   {
    "id": "44a95128ea862ad6",
    "puesto": "Comercial Sr. Agro",
