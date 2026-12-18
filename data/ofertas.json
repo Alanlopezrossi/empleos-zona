@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T03:44-03:00",
+ "actualizado": "2026-12-18T12:50-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,15 +30,16 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 41,
+   "encontrados": 42,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 257,
-   "errores": 0
+   "encontrados": 222,
+   "errores": 2,
+   "ultimo_error": "Chivilcoy: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Chivilcoy%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20laboral%22"
   },
   "Buscador web": {
-   "encontrados": 150,
+   "encontrados": 204,
    "errores": 0
   }
  },
