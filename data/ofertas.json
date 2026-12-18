@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T18:19-03:00",
+ "actualizado": "2026-12-18T03:44-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,11 +34,11 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 251,
+   "encontrados": 257,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 180,
+   "encontrados": 150,
    "errores": 0
   }
  },
@@ -333,18 +333,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeU1LaERUODVtb0R0c1hsSGFUeEtuTHNCdVlMLWZSQVZzWXZtZU9kTWZyekhMUnZ5OXdTV2tyRnpZNHZCQUZyMncwU21CdXdSeHpNb1REUzNoMEpUbkd1RlIzNk90cW5PZElWMjlXQmx3VXVkaHBwZG1CUkhxU19hV1JjeGlTN1g2QjdJem1LY3NJeE5vUzMyZXMwYUFBXzdmLTdKSzdJZjM1VnBMb215eFFYV0xPRVJ0NXdWVURIUXhlYjhhX2pFWHpzLWNtRDJp?oc=5",
    "fecha": "2026-11-20",
    "detectado": "2026-11-22"
-  },
-  {
-   "id": "42d361b775b02691",
-   "puesto": "mecánico electrónico",
-   "empresa": "WESTEN SERVICE CHIVILCOY S.A.",
-   "localidad": "Chivilcoy",
-   "rubro": "Construcción y oficios",
-   "resumen": "",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-mecanico-electronico-con-experiencia-en-diagnositco-de-fallas-en-chivilcoy-F6D0F69F187A7AD561373E686DCF3405",
-   "fecha": "2026-11-17",
-   "detectado": "2026-11-17"
   }
  ]
 }
