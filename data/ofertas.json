@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T21:29-03:00",
+ "actualizado": "2026-12-21T04:21-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,11 +34,11 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 256,
+   "encontrados": 255,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 170,
+   "encontrados": 190,
    "errores": 0
   }
  },
@@ -321,30 +321,6 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-9-de-julio-57A8A65998F2902461373E686DCF3405",
    "fecha": "2026-11-25",
    "detectado": "2026-11-25"
-  },
-  {
-   "id": "05a13d549bbaf60a",
-   "puesto": "Convocatoria CePEAC",
-   "empresa": "CePEAC SALADILLO",
-   "localidad": "Saladillo",
-   "rubro": "Sector público",
-   "resumen": "Convocatoria pública para puestos en CePEAC, requisitos y proceso de selección.",
-   "fuente": "Noticias locales",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xbEZwV29mUXA0ZFpLY01YWllodkRqbUY5bVFBTFBmT00tLW9RT3hZcjVHVk5DWDZkSVBiYmVFMlZual9oVEhLVmxvd254eXF3SVRQN0VBYUdwVi04bm1DeFJhOFFLWXFXbEc5aElR0gFuQVVfeXFMTjFsRnBXb2ZRcDRkWktjTVhaWWh2RGptRjltUUFMUGZPTS0tb1FPeFlyNUdWTkNYNmRJUGJiZUUyVm5qX2hUSEtWbG93bnh5cXdJVFA3RUFhR3BWLThubUN4UmE4UUtZcVdsRzloSVE?oc=5",
-   "fecha": "2026-11-20",
-   "detectado": "2026-11-25"
-  },
-  {
-   "id": "b40f3d8879f1b4a0",
-   "puesto": "Vendedor",
-   "empresa": "Distribuidora Babilonia",
-   "localidad": "Saladillo",
-   "rubro": "Comercio y ventas",
-   "resumen": "Vendedor para equipo de trabajo, requisitos no especificados.",
-   "fuente": "Noticias locales",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeU1LaERUODVtb0R0c1hsSGFUeEtuTHNCdVlMLWZSQVZzWXZtZU9kTWZyekhMUnZ5OXdTV2tyRnpZNHZCQUZyMncwU21CdXdSeHpNb1REUzNoMEpUbkd1RlIzNk90cW5PZElWMjlXQmx3VXVkaHBwZG1CUkhxU19hV1JjeGlTN1g2QjdJem1LY3NJeE5vUzMyZXMwYUFBXzdmLTdKSzdJZjM1VnBMb215eFFYV0xPRVJ0NXdWVURIUXhlYjhhX2pFWHpzLWNtRDJp?oc=5",
-   "fecha": "2026-11-20",
-   "detectado": "2026-11-22"
   }
  ]
 }
