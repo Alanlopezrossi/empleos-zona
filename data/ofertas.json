@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T04:21-03:00",
+ "actualizado": "2026-12-21T16:10-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,11 +34,12 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 255,
-   "errores": 0
+   "encontrados": 191,
+   "errores": 1,
+   "ultimo_error": "25 de Mayo: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%2225%20de%20Mayo%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20labo"
   },
   "Buscador web": {
-   "encontrados": 190,
+   "encontrados": 180,
    "errores": 0
   }
  },
