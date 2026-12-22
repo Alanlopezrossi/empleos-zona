@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T23:44-03:00",
+ "actualizado": "2026-12-22T13:56-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,19 +30,43 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 45,
+   "encontrados": 46,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 259,
+   "encontrados": 263,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 130,
+   "encontrados": 160,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "06e82d0bc4f377b4",
+   "puesto": "Ingeniero/a de Protección Contra Incendios (PCI)",
+   "empresa": "Sellectia LLC",
+   "localidad": "25 de Mayo",
+   "rubro": "Otros",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-de-proteccion-contra-incendios-pci-remoto-en-25-de-mayo-EFD08900DB0CDA4D61373E686DCF3405",
+   "fecha": "2026-12-22",
+   "detectado": "2026-12-22"
+  },
+  {
+   "id": "f6222e429f336793",
+   "puesto": "Cajeros/as y repositores/as para importante Supermercado Zona Chivilcoy",
+   "empresa": "Grupo Gestión",
+   "localidad": "Chivilcoy",
+   "rubro": "Comercio y ventas",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajerosas-y-repositoresas-para-importante-supermercado-zona-chivilcoy-ingreso-inmediato-en-chivilcoy-1515C4FD07F06E5261373E686DCF3405",
+   "fecha": "2026-12-22",
+   "detectado": "2026-12-22"
+  },
   {
    "id": "6c662adf3fa612fa",
    "puesto": "Vendedor comercial",
