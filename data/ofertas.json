@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:10-03:00",
+ "actualizado": "2026-12-21T23:44-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,20 +30,43 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 43,
+   "encontrados": 45,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 191,
-   "errores": 1,
-   "ultimo_error": "25 de Mayo: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%2225%20de%20Mayo%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20labo"
+   "encontrados": 259,
+   "errores": 0
   },
   "Buscador web": {
-   "encontrados": 180,
+   "encontrados": 130,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "6c662adf3fa612fa",
+   "puesto": "Vendedor comercial",
+   "empresa": "NEW AMERICAN WORLD S. R. L.",
+   "localidad": "Saladillo",
+   "rubro": "Comercio y ventas",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedor-comercial-con-experiencia-en-venta-de-alambres-galvanizados-en-saladillo-6D8852958EEA5D8C61373E686DCF3405",
+   "fecha": "2026-12-21",
+   "detectado": "2026-12-21"
+  },
+  {
+   "id": "b2aa9c6ae897a65c",
+   "puesto": "Cajeros/as y repositores/as para importante Supermercado en Saladillo",
+   "empresa": "Grupo Gestión",
+   "localidad": "Saladillo",
+   "rubro": "Comercio y ventas",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajerosas-y-repositoresas-para-importante-supermercado-en-saladillo-ingreso-inmediato-en-saladillo-66311B6551B8532E61373E686DCF3405",
+   "fecha": "2026-12-21",
+   "detectado": "2026-12-21"
+  },
   {
    "id": "aaf8a477e6e1030b",
    "puesto": "Ejecutivo/a de Captación y Desarrollo de Comercios (Trabajo en Calle y Remoto) / Lobos",
