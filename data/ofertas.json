@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T13:43-03:00",
+ "actualizado": "2026-12-23T18:59-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,19 +30,31 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 46,
+   "encontrados": 47,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 261,
+   "encontrados": 259,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 153,
+   "encontrados": 216,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "f88e17e46413fcf2",
+   "puesto": "Activador/a Preventista para Importante Supermercado en Chivilcoy",
+   "empresa": "Grupo Gestión",
+   "localidad": "Chivilcoy",
+   "rubro": "Comercio y ventas",
+   "resumen": "",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-activadora-preventista-para-importante-supermercado-en-chivilcoy-en-chivilcoy-EAC3A3F10F627F8D61373E686DCF3405",
+   "fecha": "2026-12-23",
+   "detectado": "2026-12-23"
+  },
   {
    "id": "06e82d0bc4f377b4",
    "puesto": "Ingeniero/a de Protección Contra Incendios (PCI)",
