@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T04:22-03:00",
+ "actualizado": "2026-12-26T12:45-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,15 +30,16 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 46,
+   "encontrados": 45,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 242,
-   "errores": 0
+   "encontrados": 162,
+   "errores": 2,
+   "ultimo_error": "9 de Julio: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%229%20de%20Julio%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20labo"
   },
   "Buscador web": {
-   "encontrados": 201,
+   "encontrados": 250,
    "errores": 0
   }
  },
@@ -104,6 +105,18 @@
    "detectado": "2026-12-21"
   },
   {
+   "id": "63c61e07ee3e56e0",
+   "puesto": "Comercial Sr. Agro",
+   "empresa": "B&B Consultores",
+   "localidad": "25 de Mayo",
+   "rubro": "Agro",
+   "resumen": "Comercial senior para empresa agropecuaria. Postular disponible hace 2 y 7 días.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-25-de-mayo-5819F402EE2DC61761373E686DCF3405",
+   "fecha": "2026-12-19",
+   "detectado": "2026-12-26"
+  },
+  {
    "id": "aaf8a477e6e1030b",
    "puesto": "Ejecutivo/a de Captación y Desarrollo de Comercios (Trabajo en Calle y Remoto) / Lobos",
    "empresa": "Solvens Servicios Especializados",
@@ -149,7 +162,10 @@
    "fuente": "Computrabajo",
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-9-de-julio-14F809E50859AF2D61373E686DCF3405",
    "fecha": "2026-12-16",
-   "detectado": "2026-12-16"
+   "detectado": "2026-12-16",
+   "otras_fuentes": [
+    "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-9-de-julio-57A8A65998F2902461373E686DCF3405"
+   ]
   },
   {
    "id": "0029ac4a4382725a",
@@ -196,18 +212,6 @@
    "resumen": "Vacante comercial en Lobos para terminales de cobro POS; publicada hace 3 horas.",
    "fuente": "Computrabajo",
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-comercial-terminales-de-cobros-pos-lobos-en-lobos-885DAAFA166A5DA261373E686DCF3405",
-   "fecha": "2026-12-14",
-   "detectado": "2026-12-14"
-  },
-  {
-   "id": "29c9103a89656b0d",
-   "puesto": "Ingeniero/a de mantenimiento",
-   "empresa": "Consultores de Empresas",
-   "localidad": "Chivilcoy",
-   "rubro": "Industria y producción",
-   "resumen": "Vacante de mantenimiento en Chivilcoy; publicada hace 7 días.",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-mantenimiento-en-chivilcoy-4F6D007C5329778261373E686DCF3405",
    "fecha": "2026-12-14",
    "detectado": "2026-12-14"
   },
