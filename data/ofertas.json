@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T13:20-03:00",
+ "actualizado": "2026-12-27T18:28-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,7 +30,7 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 45,
+   "encontrados": 44,
    "errores": 0
   },
   "Google Noticias": {
@@ -38,7 +38,7 @@
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 190,
+   "encontrados": 210,
    "errores": 0
   }
  },
@@ -192,18 +192,6 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-ventas-en-lobos-646EC2ECEB859D8A61373E686DCF3405",
    "fecha": "2026-12-15",
    "detectado": "2026-12-15"
-  },
-  {
-   "id": "daa0abfad40c53db",
-   "puesto": "Administrativo/a de Atención al Cliente y Postventa",
-   "empresa": "Importante empresa del sector de Mantenimiento",
-   "localidad": "25 de Mayo",
-   "rubro": "Administración y oficina",
-   "resumen": "Atención al cliente y postventa; modalidad presencial y remota, salario mensual de $1.150.000.",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativoa-de-atencion-al-cliente-y-postventa-en-25-de-mayo-4353F881F6B9935E61373E686DCF3405",
-   "fecha": "2026-12-14",
-   "detectado": "2026-12-14"
   },
   {
    "id": "8313e4426333e536",
