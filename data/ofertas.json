@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T21:55-03:00",
+ "actualizado": "2026-12-27T04:23-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,11 +34,11 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 234,
+   "encontrados": 230,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 241,
+   "encontrados": 210,
    "errores": 0
   }
  },
@@ -113,7 +113,10 @@
    "fuente": "Computrabajo",
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-25-de-mayo-5819F402EE2DC61761373E686DCF3405",
    "fecha": "2026-12-19",
-   "detectado": "2026-12-26"
+   "detectado": "2026-12-26",
+   "otras_fuentes": [
+    "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-25-de-mayo-77D2F6F18688675D61373E686DCF3405"
+   ]
   },
   {
    "id": "aaf8a477e6e1030b",
