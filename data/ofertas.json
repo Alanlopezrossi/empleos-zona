@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T05:19-03:00",
+ "actualizado": "2026-12-28T17:09-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,16 +30,15 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 45,
+   "encontrados": 44,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 209,
-   "errores": 1,
-   "ultimo_error": "Alberti: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Alberti%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%20laboral%22%20O"
+   "encontrados": 224,
+   "errores": 0
   },
   "Buscador web": {
-   "encontrados": 204,
+   "encontrados": 171,
    "errores": 0
   }
  },
@@ -277,18 +276,6 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-cajeroas-para-empresa-de-pagos-zona-chivilcoy-en-chivilcoy-D44E0C9A49F2777861373E686DCF3405",
    "fecha": "2026-12-08",
    "detectado": "2026-12-15"
-  },
-  {
-   "id": "5220935a1ce84693",
-   "puesto": "Asistente de Servicios Payway",
-   "empresa": "Siscard",
-   "localidad": "9 de Julio",
-   "rubro": "Comercio y ventas",
-   "resumen": "Atención de servicios Payway para comercios; requiere residencia en 9 de Julio.",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-servicios-payway-para-comercios-con-residencia-en-9-de-julio--en-9-de-julio-B204C331DA17538761373E686DCF3405",
-   "fecha": "2026-12-08",
-   "detectado": "2026-12-08"
   },
   {
    "id": "39958114cfcb5e41",
