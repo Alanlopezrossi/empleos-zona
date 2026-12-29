@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T17:09-03:00",
+ "actualizado": "2026-12-29T00:45-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,19 +30,31 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 44,
+   "encontrados": 45,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 224,
+   "encontrados": 225,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 171,
+   "encontrados": 132,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "9714f41c97fee734",
+   "puesto": "Instalador de muebles comerciales",
+   "empresa": "Consultores de Empresas",
+   "localidad": "Bragado",
+   "rubro": "Construcción y oficios",
+   "resumen": "Instalador de muebles comerciales en Bragado. Requisitos y jornada a confirmar.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-instalador-de-muebles-comerciales--bragado-en-bragado-BF17AEF0CC5F993761373E686DCF3405",
+   "fecha": "2026-12-29",
+   "detectado": "2026-12-29"
+  },
   {
    "id": "ff5746459526891d",
    "puesto": "Técnico Químico / Analista de Control de Calidad (Eventual) Chivilcoy req2610047",
