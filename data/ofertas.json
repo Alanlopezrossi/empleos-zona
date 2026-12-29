@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T00:45-03:00",
+ "actualizado": "2026-12-29T14:23-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,15 +30,15 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 45,
+   "encontrados": 47,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 225,
+   "encontrados": 219,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 132,
+   "encontrados": 260,
    "errores": 0
   }
  },
@@ -52,6 +52,18 @@
    "resumen": "Instalador de muebles comerciales en Bragado. Requisitos y jornada a confirmar.",
    "fuente": "Computrabajo",
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-instalador-de-muebles-comerciales--bragado-en-bragado-BF17AEF0CC5F993761373E686DCF3405",
+   "fecha": "2026-12-29",
+   "detectado": "2026-12-29"
+  },
+  {
+   "id": "85546f6f2366fe48",
+   "puesto": "Armador de Stand y Muebles",
+   "empresa": "Consultores de Empresas",
+   "localidad": "Bragado",
+   "rubro": "Construcción y oficios",
+   "resumen": "Armado de stands y muebles en Bragado, oportunidad laboral inmediata.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-armador-de-stand-y-muebles-bragado-en-bragado-F86EB3054F272D1A61373E686DCF3405",
    "fecha": "2026-12-29",
    "detectado": "2026-12-29"
   },
