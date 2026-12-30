@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T22:55-03:00",
+ "actualizado": "2026-12-30T14:07-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,7 +30,7 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 47,
+   "encontrados": 48,
    "errores": 0
   },
   "Google Noticias": {
@@ -38,11 +38,23 @@
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 212,
+   "encontrados": 150,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "2c78ec1937b14352",
+   "puesto": "Ejecutivo Comercial",
+   "empresa": "ManpowerGroup",
+   "localidad": "Lobos",
+   "rubro": "Comercio y ventas",
+   "resumen": "Puesto en Calle Mercado Libre Point Lobos, modalidad presencial y remota.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivo-comercial-en-calle-mercado-libre-point-lobos-lobos-en-lobos-BD0EBE50BF17503161373E686DCF3405",
+   "fecha": "2026-12-30",
+   "detectado": "2026-12-30"
+  },
   {
    "id": "9714f41c97fee734",
    "puesto": "Instalador de muebles comerciales",
