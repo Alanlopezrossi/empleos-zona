@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T14:07-03:00",
+ "actualizado": "2026-12-30T19:48-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,15 +30,15 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 48,
+   "encontrados": 49,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 226,
+   "encontrados": 218,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 150,
+   "encontrados": 180,
    "errores": 0
   }
  },
@@ -52,6 +52,30 @@
    "resumen": "Puesto en Calle Mercado Libre Point Lobos, modalidad presencial y remota.",
    "fuente": "Computrabajo",
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivo-comercial-en-calle-mercado-libre-point-lobos-lobos-en-lobos-BD0EBE50BF17503161373E686DCF3405",
+   "fecha": "2026-12-30",
+   "detectado": "2026-12-30"
+  },
+  {
+   "id": "aa20acc2ed70bbd2",
+   "puesto": "Abogado/a",
+   "empresa": "La Provincia",
+   "localidad": "Roque Pérez",
+   "rubro": "Sector público",
+   "resumen": "Oferta para abogados recién graduados, recepción de postulaciones hasta el 15 de enero.",
+   "fuente": "Noticias locales",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM3Y2NE9qX0lzLWNRcEpjWFROWENoem15YmZlZGxOVzNudjV1Q3FuQ01Zb2ZCbWNlN0dvdDRZMHcxZDN3c2FlWmhtRmRrcHJCM1IyMDVDLXlPOUliMzZHOTBQeEM2WWExY3hKbG1lUFZMbEcwMjROOEt1SGRCeW5jRjB6LUdoVXBid3E2OW90ejhaNWt0d3U5YkVqUUVtSFBMbzVPeTlnSmZTZWh4dWZTVWFrczlzNzdjQm1maEMzRzFKd3FlWndsdGp2RVhqYXlZUkdPcNIB2gFBVV95cUxQUzlOSzc3QjJBNUUyM0xKX3ItZlhRbWdqNVRwbEUyeWpxWlF1d1JrV1M3YjNDZDcwSXYwSkJlUGFiU1pDYXNyVTJPTEtHYzBlNGR3TkFnX2I0SE9PU2R2enBqU1lXcmZrZjl0V01ZQVVuS0J1aWhGdEh6YmgxV2pCWDRQS0VLMmV2amZRTVZwb2w3WTdyUWdQR3JfQjJkQXI2TWF6bWhfTjExZk1yMDgtaENrUlg4cXZlcF9FRDB0Z2c1eHE2ZzRYWE5mS2Z6VkdnQ0p4WTVIalI5QQ?oc=5",
+   "fecha": "2026-12-30",
+   "detectado": "2026-12-30"
+  },
+  {
+   "id": "31c54c8d022302ad",
+   "puesto": "Operario de Carga y descarga",
+   "empresa": "Grupo Gestión",
+   "localidad": "Bragado",
+   "rubro": "Otros",
+   "resumen": "Búsqueda de operario para carga y descarga en zona Bragado, requisito disponibilidad inmediata.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operario-de-carga-y-descarga-zona-bragado-en-bragado-32B91FC440734DE761373E686DCF3405",
    "fecha": "2026-12-30",
    "detectado": "2026-12-30"
   },
