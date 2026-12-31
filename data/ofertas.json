@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T05:00-03:00",
+ "actualizado": "2026-12-31T14:19-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,12 +34,11 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 117,
-   "errores": 3,
-   "ultimo_error": "General Alvear: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22General%20Alvear%22%20%28%22busca%20personal%22%20OR%20%22se%20necesita%22%20OR%20%22b%C3%BAsqueda%"
+   "encontrados": 212,
+   "errores": 0
   },
   "Buscador web": {
-   "encontrados": 220,
+   "encontrados": 165,
    "errores": 0
   }
  },
@@ -115,6 +114,42 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-quimico-analista-de-control-de-calidad-eventual-chivilcoy-req2610047-en-chivilcoy-A63A45C24F979EC761373E686DCF3405",
    "fecha": "2026-12-28",
    "detectado": "2026-12-28"
+  },
+  {
+   "id": "7f3b24be0058adb4",
+   "puesto": "Ayudante de Cocina",
+   "empresa": "Grupo Gestión",
+   "localidad": "Bragado",
+   "rubro": "Gastronomía y hotelería",
+   "resumen": "Ayudante para comedor industrial. Postular disponible. Experiencia y horario no detallados.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ayudante-de-cocina-para-comedor-industrial-en-bragado-B6EC62336C22934661373E686DCF3405",
+   "fecha": "2026-12-25",
+   "detectado": "2026-12-31"
+  },
+  {
+   "id": "fc888c02f1413d37",
+   "puesto": "Operario de Producción",
+   "empresa": "Bayton",
+   "localidad": "Bragado",
+   "rubro": "Industria y producción",
+   "resumen": "Operarios de producción en Bragado. Requisitos y horario no especificados.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operarios-de-produccion-bragado-en-bragado-8D4EEB7A47AC121D61373E686DCF3405",
+   "fecha": "2026-12-24",
+   "detectado": "2026-12-31"
+  },
+  {
+   "id": "80e86b734c877580",
+   "puesto": "Pickers",
+   "empresa": "Zwork",
+   "localidad": "9 de Julio",
+   "rubro": "Comercio y ventas",
+   "resumen": "Pickers en 9 de Julio, Buenos Aires, hace 7 días.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-pickers-9-de-julio-part-time-4hs-en-9-de-julio-E4690395CC6A672861373E686DCF3405",
+   "fecha": "2026-12-24",
+   "detectado": "2026-12-31"
   },
   {
    "id": "f88e17e46413fcf2",
