@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T22:56-03:00",
+ "actualizado": "2027-01-01T14:35-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -30,15 +30,15 @@
  ],
  "fuentes": {
   "Computrabajo": {
-   "encontrados": 49,
+   "encontrados": 48,
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 218,
+   "encontrados": 236,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 159,
+   "encontrados": 218,
    "errores": 0
   }
  },
@@ -350,18 +350,6 @@
    "detectado": "2026-12-13"
   },
   {
-   "id": "4b895ae8fe473fa6",
-   "puesto": "Asistente de Servicios Payway",
-   "empresa": "Siscard",
-   "localidad": "Saladillo",
-   "rubro": "Comercio y ventas",
-   "resumen": "Atención de servicios Payway para comercios; requiere residencia en Saladillo.",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-servicios-payway-para-comercios-con-residencia-en-saladillo-en-saladillo-077B0634B3E61C6261373E686DCF3405",
-   "fecha": "2026-12-10",
-   "detectado": "2026-12-12"
-  },
-  {
    "id": "4d9f6426e80e2899",
    "puesto": "Ejecutivo/a de Captación y Desarrollo de Comercios",
    "empresa": "Solvens Servicios Especializados",
@@ -408,18 +396,6 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operariosas-de-produccion-zona-chivilcoy-en-chivilcoy-76D3216AFEDD90C661373E686DCF3405",
    "fecha": "2026-12-03",
    "detectado": "2026-12-03"
-  },
-  {
-   "id": "8aa39525efa126ee",
-   "puesto": "Vigilador/a",
-   "empresa": "Grupo San Miguel",
-   "localidad": "9 de Julio",
-   "rubro": "Seguridad",
-   "resumen": "Vacante de vigilador en 9 de Julio; remuneración mensual publicada.",
-   "fuente": "Computrabajo",
-   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vigilador-localidad-9-de-julio-buenos-aires-en-9-de-julio-5C129B557D34082161373E686DCF3405",
-   "fecha": "2026-12-01",
-   "detectado": "2026-12-01"
   }
  ]
 }
