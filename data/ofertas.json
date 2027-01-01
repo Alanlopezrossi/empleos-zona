@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T14:19-03:00",
+ "actualizado": "2026-12-31T22:56-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,15 +34,27 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 212,
+   "encontrados": 218,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 165,
+   "encontrados": 159,
    "errores": 0
   }
  },
  "ofertas": [
+  {
+   "id": "cd2a1211bb06b725",
+   "puesto": "Encargado de comedor industrial",
+   "empresa": "LISERAR S A",
+   "localidad": "Bragado",
+   "rubro": "Gastronomía y hotelería",
+   "resumen": "Encargado comedor industrial. $2.500.000 mensual.",
+   "fuente": "Web",
+   "url": "https://support.google.com/chrome/thread/171175871/url-with-s-in-place-of-query?hl=en",
+   "fecha": "2026-12-31",
+   "detectado": "2026-12-31"
+  },
   {
    "id": "2c78ec1937b14352",
    "puesto": "Ejecutivo Comercial",
@@ -114,6 +126,18 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-quimico-analista-de-control-de-calidad-eventual-chivilcoy-req2610047-en-chivilcoy-A63A45C24F979EC761373E686DCF3405",
    "fecha": "2026-12-28",
    "detectado": "2026-12-28"
+  },
+  {
+   "id": "e1d5ad4129239277",
+   "puesto": "Ejecutivo/a de Captación y Desarrollo de Comercios",
+   "empresa": "Solvens Servicios Especializados",
+   "localidad": "9 de Julio",
+   "rubro": "Comercio y ventas",
+   "resumen": "Captación de comercios con trabajo mixto (calle/remoto) en 9 de Julio.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-9-de-julio-57A8A65998F2902461373E686DCF3405",
+   "fecha": "2026-12-27",
+   "detectado": "2026-12-31"
   },
   {
    "id": "7f3b24be0058adb4",
