@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T14:35-03:00",
+ "actualizado": "2027-01-01T23:01-03:00",
  "localidades": [
   "25 de Mayo",
   "Saladillo",
@@ -34,11 +34,11 @@
    "errores": 0
   },
   "Google Noticias": {
-   "encontrados": 236,
+   "encontrados": 208,
    "errores": 0
   },
   "Buscador web": {
-   "encontrados": 218,
+   "encontrados": 161,
    "errores": 0
   }
  },
@@ -138,6 +138,18 @@
    "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-comercial-sr-agro-en-9-de-julio-57A8A65998F2902461373E686DCF3405",
    "fecha": "2026-12-27",
    "detectado": "2026-12-31"
+  },
+  {
+   "id": "8aa39525efa126ee",
+   "puesto": "Vigilador",
+   "empresa": "Grupo San Miguel",
+   "localidad": "9 de Julio",
+   "rubro": "Seguridad",
+   "resumen": "Vigilador local 9 de Julio, $1.689.650 mensuales, hace 7 días.",
+   "fuente": "Computrabajo",
+   "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vigilador-localidad-9-de-julio-buenos-aires-en-9-de-julio-5C129B557D34082161373E686DCF3405",
+   "fecha": "2026-12-25",
+   "detectado": "2027-01-01"
   },
   {
    "id": "7f3b24be0058adb4",
